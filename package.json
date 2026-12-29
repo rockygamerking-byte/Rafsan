@@ -1,0 +1,1 @@
+{"name":"roblox-outfit-service","private":true,"type":"module","scripts":{"start":"node outfit-service.mjs"},"engines":{"node":">=18"}}
